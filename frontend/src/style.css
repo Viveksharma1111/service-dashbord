@@ -1,0 +1,181 @@
+@import "tailwindcss";
+body {
+  background: #f5f7fb;
+  color: #19233e;
+  font:
+    14px/1.5 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main,
+nav {
+  width: min(94%, 1220px);
+  margin: auto;
+}
+header {
+  background: #171e38;
+  color: white;
+}
+nav {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  gap: 12px;
+  font-weight: 600;
+}
+nav svg {
+  background: #655df5;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  padding: 5px;
+}
+em {
+  height: 20px;
+  border-left: 1px solid #525970;
+  margin: 0 6px;
+}
+main {
+  padding: 30px 0;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+}
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+select,
+input,
+button,
+section {
+  background: white;
+  border: 1px solid #e0e5ef;
+  border-radius: 14px;
+  box-shadow: 0 2px 4px #19233e05;
+}
+select,
+input,
+button {
+  padding: 0 12px;
+  border-radius: 8px;
+  height: 39px;
+  cursor: pointer;
+  color: #37425c;
+}
+button:hover {
+  background: #eeecff;
+}
+section {
+  min-width: 0;
+  padding: 21px;
+}
+.card,
+small {
+  color: #62708a;
+  font-weight: 500;
+}
+small {
+  font-size: 12px;
+}
+strong {
+  display: block;
+  color: #151f39;
+  font-size: 30px;
+  letter-spacing: -0.8px;
+  margin: 5px 0;
+}
+i {
+  float: right;
+  padding: 11px;
+  background: #eeecff;
+  color: #6559eb;
+  border-radius: 12px;
+}
+.card:nth-child(2) i {
+  background: #fff2e5;
+  color: #dd761e;
+}
+.card:last-child i {
+  background: #dcfaf3;
+  color: #048873;
+}
+h2 {
+  font-weight: 650;
+  font-size: 17px;
+  margin-bottom: 16px;
+}
+h2 svg {
+  display: inline;
+  width: 19px;
+  margin-right: 8px;
+  color: #6056ec;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  background: #6056ec;
+  border-radius: 100%;
+}
+p {
+  padding: 11px 0;
+  color: #475370;
+  font-size: 13px;
+}
+p + p {
+  border-top: 1px solid #edf0f6;
+}
+.recharts-cartesian-axis-line,
+.recharts-cartesian-axis-tick-line {
+  display: none;
+}
+.recharts-text {
+  font-size: 11px;
+  fill: #68758c;
+}
+table {
+  width: 100%;
+  white-space: nowrap;
+  text-align: right;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #edf0f6;
+}
+th {
+  background: #f7f9fc;
+  font-size: 12px;
+  color: #5c6982;
+}
+:is(th, td):nth-child(-n + 2) {
+  text-align: left;
+}
+td:first-child {
+  font-weight: 600;
+}
+tr:hover {
+  background: #fafaff;
+}
+td span {
+  border-radius: 18px;
+  font-size: 12px;
+  padding: 4px 9px;
+}
+.Healthy {
+  background: #def8ef;
+  color: #057356;
+}
+.Watch {
+  background: #fff2cf;
+  color: #895800;
+}
+.Critical {
+  background: #ffe6ed;
+  color: #ae2241;
+}
